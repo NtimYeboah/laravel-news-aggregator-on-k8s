@@ -36,7 +36,7 @@ RUN apt-get update \
     && apt-get install -y \
         libzip-dev \
         unzip \
-    && docker-php-ext-install opcache zip pdo pdo_mysql \
+    && docker-php-ext-install pcntl opcache zip pdo pdo_mysql \
     && pecl install redis-5.3.7 \
     && docker-php-ext-enable redis
 

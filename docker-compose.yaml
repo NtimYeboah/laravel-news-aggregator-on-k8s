@@ -1,12 +1,13 @@
 version: '3'
 
 services:
-  php:
-    image: laravel-news-aggregator-on-k8s-php:0.0.1
-    volumes:
-      - ./.env:/var/www/html/.env
 
   web:
     image: laravel-news-aggregator-on-k8s-nginx:0.0.1
     ports:
       - "80:80"
+
+  php:
+    image: laravel-news-aggregator-on-k8s-php:0.0.1
+    volumes:
+      - ./.env:/var/www/html/.env
